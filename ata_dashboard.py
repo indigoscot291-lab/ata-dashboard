@@ -2731,8 +2731,8 @@ elif page_choice == "National & District Rings":
             if search_type == "Name":
                 name_query = st.text_input("Enter full or partial name (Last, First, or both):").strip().lower()
                 if name_query:
-                    ln_col = col_map.get("Last Name")
-                    fn_col = col_map.get("First Name")
+                    ln_col = col_map.get("LAST NAME")
+                    fn_col = col_map.get("FIRST NAME")
                     if ln_col and fn_col:
                         mask = (
                             rings_df[ln_col].astype(str).str.lower().str.contains(name_query, na=False)
@@ -2758,8 +2758,8 @@ elif page_choice == "National & District Rings":
                             members_filtered['MemberFirstName'].str.strip() + " " +
                             members_filtered['MemberLastName'].str.strip()
                         ).str.lower()
-                        ln_col = col_map.get("Last Name")
-                        fn_col = col_map.get("First Name")
+                        ln_col = col_map.get("LAST NAME")
+                        fn_col = col_map.get("FIRST NAME")
                         if ln_col and fn_col:
                             rings_fullname = (
                                 rings_df[fn_col].astype(str).str.strip() + " " +
@@ -2815,8 +2815,8 @@ elif page_choice == "National & District Rings":
             if search_type == "Name":
                 name_query = st.text_input("Enter full or partial name (Last, First, or both):").strip().lower()
                 if name_query:
-                    ln_col = col_map.get("Last Name")
-                    fn_col = col_map.get("First Name")
+                    ln_col = col_map.get("LAST NAME")
+                    fn_col = col_map.get("FIRST NAME")
                     if ln_col and fn_col:
                         mask = (
                             rings_df[ln_col].astype(str).str.lower().str.contains(name_query, na=False)
@@ -2842,8 +2842,8 @@ elif page_choice == "National & District Rings":
                             members_filtered['MemberFirstName'].str.strip() + " " +
                             members_filtered['MemberLastName'].str.strip()
                         ).str.lower()
-                        ln_col = col_map.get("Last Name")
-                        fn_col = col_map.get("First Name")
+                        ln_col = col_map.get("LAST NAME")
+                        fn_col = col_map.get("FIRST NAME")
                         if ln_col and fn_col:
                             rings_fullname = (
                                 rings_df[fn_col].astype(str).str.strip() + " " +
