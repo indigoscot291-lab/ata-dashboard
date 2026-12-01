@@ -2787,8 +2787,9 @@ elif page_choice == "National & District Rings":
             #XRINGS_CSV_URL = "https://docs.google.com/spreadsheets/d/1QU15tioA84Vhfq0k_19cwIiiDQHZB_IZFHNznBCnadc/gviz/tq?tqx=out:csv&gid=0"
             #XRINGS_CSV_URL = "https://docs.google.com/spreadsheets/d/1sESAkJ10uKgXUU3ErCHf4BfVi4wSJvvo5SGCakKpDno/export?format=csv"
             #XRINGS_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQlZFFS5keWU6Q65fbtQRUtG-f90a37Q80ZcVRGtmKEEgA4RvJbXx8yp3eIhk6kiQ/pub?output=csv&gid=869570171"
-            XRINGS_CSV_URL = "https://docs.google.com/spreadsheets/d/1-bU8VG6xOrW8v97nWO9My_fZKlat2BhYIntGikvGsAY/export?format=csv"
-            MEMBERS_SHEET_URL = "https://docs.google.com/spreadsheets/d/1aKKUuMbz71NwRZR-lKdVo52X3sE-XgOJjRyhvlshOdM/export?format=csv"
+            #XRINGS_CSV_URL = "https://docs.google.com/spreadsheets/d/1-bU8VG6xOrW8v97nWO9My_fZKlat2BhYIntGikvGsAY/export?format=csv"
+            XRINGS_CSV_URL = "https://docs.google.com/spreadsheets/d/1dG7ihD4uMqFKCmImQsMdCOrYJxHo9UgHThdBLWF2NuI/export?format=csv"            
+			MEMBERS_SHEET_URL = "https://docs.google.com/spreadsheets/d/1aKKUuMbz71NwRZR-lKdVo52X3sE-XgOJjRyhvlshOdM/export?format=csv"
 
             try:
                 rings_df = pd.read_csv(XRINGS_CSV_URL)
@@ -2825,7 +2826,7 @@ elif page_choice == "National & District Rings":
                         results = rings_df.loc[mask].copy()
 
             elif search_type == "Division Assigned":
-                div_col = col_map.get("Competition Division")
+                div_col = col_map.get("CREATIVE/XTREME RING IDENTIFIERS")
                 if div_col:
                     divisions = sorted(rings_df[div_col].dropna().astype(str).unique())
                     sel_div = st.selectbox("Select Division Assigned (or leave blank):", [""] + divisions)
