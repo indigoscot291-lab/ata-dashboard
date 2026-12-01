@@ -2867,7 +2867,8 @@ elif page_choice == "National & District Rings":
             #This was ATA JUDGE_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTJOBNJ49nc8Scigr4QfyQJphqeK-pmEs9oDxNXSAekIECIsdnQF4LpjKzRABCF9g/pub?output=csv&gid=1460144985"
             #JUDGE_CSV_URL = "https://docs.google.com/spreadsheets/d/1dwiw1x6Lh081__L5pt5RSJMuBXmDxmcnRpYClLBcBVI/gviz/tq?tqx=out:csv&gid=993945995"
             #JUDGE_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTBTyxtJuE7Z26c2NMnr5jqu0esi5iioMudVmHSnSm9wCKFN1I8OKHoTX1vUe0o4A/pub?output=csv"
-            JUDGE_CSV_URL = "https://docs.google.com/spreadsheets/d/1PZvu-TvKi2OyZBWT9W-b9tHwcVpzKeDio5vu_PlVBuA/export?format=csv"
+            #JUDGE_CSV_URL = "https://docs.google.com/spreadsheets/d/1PZvu-TvKi2OyZBWT9W-b9tHwcVpzKeDio5vu_PlVBuA/export?format=csv"
+            JUDGE_CSV_URL = "https://docs.google.com/spreadsheets/d/1Fpc4wLxX99xuRjYGn0ghtUuyVC41whOUfhis9TA_sJQ/export?format=csv"			
             try:
                 rings_df = pd.read_csv(JUDGE_CSV_URL)
                 st.success("✅ Judges sheet loaded successfully")
@@ -2885,8 +2886,8 @@ elif page_choice == "National & District Rings":
             if search_type == "Name":
                 name_query = st.text_input("Enter full or partial name:").strip().lower()
                 if name_query:
-                    ln_col = col_map.get("Last Name")
-                    fn_col = col_map.get("First Name")
+                    ln_col = col_map.get("LAST NAME")
+                    fn_col = col_map.get("FIRST NAME")
                     if ln_col and fn_col:
                         mask = (
                             rings_df[ln_col].astype(str).str.lower().str.contains(name_query, na=False)
@@ -2896,7 +2897,7 @@ elif page_choice == "National & District Rings":
                         results = rings_df.loc[mask].copy()
 
             elif search_type == "ATA Number":
-                div_col = col_map.get("ATA#")
+                div_col = col_map.get("ATA #")
                 if div_col:
                     atanums = sorted(rings_df[div_col].dropna().astype(str).unique())
                     sel_div = st.selectbox("Select ATA Number (or leave blank):", [""] + atanums)
