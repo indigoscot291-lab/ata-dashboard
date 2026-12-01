@@ -2789,7 +2789,7 @@ elif page_choice == "National & District Rings":
             #XRINGS_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQlZFFS5keWU6Q65fbtQRUtG-f90a37Q80ZcVRGtmKEEgA4RvJbXx8yp3eIhk6kiQ/pub?output=csv&gid=869570171"
             #XRINGS_CSV_URL = "https://docs.google.com/spreadsheets/d/1-bU8VG6xOrW8v97nWO9My_fZKlat2BhYIntGikvGsAY/export?format=csv"
             XRINGS_CSV_URL = "https://docs.google.com/spreadsheets/d/1dG7ihD4uMqFKCmImQsMdCOrYJxHo9UgHThdBLWF2NuI/export?format=csv"            
-			MEMBERS_SHEET_URL = "https://docs.google.com/spreadsheets/d/1aKKUuMbz71NwRZR-lKdVo52X3sE-XgOJjRyhvlshOdM/export?format=csv"
+            MEMBERS_SHEET_URL = "https://docs.google.com/spreadsheets/d/1aKKUuMbz71NwRZR-lKdVo52X3sE-XgOJjRyhvlshOdM/export?format=csv"
 
             try:
                 rings_df = pd.read_csv(XRINGS_CSV_URL)
